@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.loqmanjan.oku",
-    "sha256_cert_fingerprints": ["BURAYA:SHA256:PARMAK:IZI"]
+    "sha256_cert_fingerprints": ["AA:BB:CC:...gerçek:değer..."]
   }
 }]
