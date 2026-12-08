@@ -1,7 +1,8 @@
-// Firebase ayarları. Boş bırakılırsa uygulama yerel demo modunda çalışır (bulut senkronu yok).
-// Kendi Firebase projenizi açtıktan sonra aşağıdaki null yerine kendi değerlerinizi yazın:
-// window.IKRA_CONFIG = {
-//   apiKey: "...", authDomain: "PROJE.firebaseapp.com", projectId: "PROJE",
-//   storageBucket: "PROJE.firebasestorage.app", messagingSenderId: "...", appId: "..."
-// };
-window.IKRA_CONFIG = null;
+window.IKRA_CONFIG = {
+  apiKey: "AIzaSyDc2VqEaRSLt-WSpJrCShJLWMLWxvwhtrA",
+  authDomain: "loqmanoku.firebaseapp.com",
+  projectId: "loqmanoku",
+  storageBucket: "loqmanoku.firebasestorage.app",
+  messagingSenderId: "178999155213",
+  appId: "1:178999155213:web:563f941477c4b875f15344"
+};
