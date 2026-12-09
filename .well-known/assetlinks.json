@@ -1,8 +1,8 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.loqmanjan.twa",
-        "sha256_cert_fingerprints": ["B3:05:90:B4:43:CE:6D:74:C6:BA:FA:66:C6:45:DE:71:07:7B:66:45:82:56:0D:77:05:3B:50:72:7D:96:0E:9E"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.loqmanjan.twa",
+    "sha256_cert_fingerprints": ["B3:05:90:B4:43:CE:6D:74:C6:BA:FA:66:C6:45:DE:71:07:7B:66:45:82:56:0D:77:05:3B:50:72:7D:96:0E:9E"]
+  }
+}]
